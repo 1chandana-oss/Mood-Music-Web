@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood-Based Music & Activity App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎶 Mood-Based Music & Activity Suggestions</h1>
+
+  <div class="mood-container">
+    <button class="mood-btn" onclick="chooseMood('happy')">
+      <img src="images/happy.png" alt="Happy">
+      <span>Happy</span>
+    </button>
+    <button class="mood-btn" onclick="chooseMood('sad')">
+      <img src="images/sad.png" alt="Sad">
+      <span>Sad</span>
+    </button>
+    <button class="mood-btn" onclick="chooseMood('stressed')">
+      <img src="images/stressed.png" alt="Stressed">
+      <span>Stressed</span>
+    </button>
+    <button class="mood-btn" onclick="chooseMood('bored')">
+      <img src="images/bored.png" alt="Bored">
+      <span>Bored</span>
+    </button>
+    <button class="mood-btn" onclick="chooseMood('relaxed')">
+      <img src="images/relaxed.png" alt="Relaxed">
+      <span>Relaxed</span>
+    </button>
+  </div>
+
+  <div id="suggestions"></div>
+
+  <div id="player-container" style="margin-top:20px; display:none;">
+  <h3>▶️ Now Playing</h3>
+  <div id="youtubePlayer"></div> <!-- no iframe here -->
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

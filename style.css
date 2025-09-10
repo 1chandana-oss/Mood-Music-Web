@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  color: white;
+  background: url("images/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.mood-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+.mood-btn {
+  margin: 10px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  transition: transform 0.2s;
+}
+
+.mood-btn img {
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: auto;
+}
+
+.mood-btn span {
+  display: block;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.mood-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.4);
+}
+
+#suggestions {
+  margin: 20px;
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  border-radius: 10px;
+  display: inline-block;
+  text-align: left;
+}
+
+/* Backgrounds for moods */
+body.happy {
+  background: url("images/happy-bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.sad {
+  background: url("images/sad-bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.stressed {
+  background: url("images/stressed-bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.bored {
+  background: url("images/bored-bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.relaxed {
+  background: url("images/relaxed-bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+@media screen and (max-width: 600px) {
+  .mood-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+#suggestions {
+  background: rgba(0,0,0,0.6);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.song-btn {
+  background: none;
+  border: none;
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 16px;
+}
+.song-btn:hover {
+  color: darkblue;
+}
